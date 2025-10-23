@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment
+.env
+.venv/
+venv/
+ENV/
+env/
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+*.pkl
+
+# Node
+node_modules/
+build/
+
+# Data
+data/
+models/
+*.csv
+*.zip
